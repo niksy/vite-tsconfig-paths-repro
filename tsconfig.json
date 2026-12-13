@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "noUncheckedSideEffectImports": false,
+    "paths": {
+      "#x/*": ["./override/*", "./shared/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.css"]
+}

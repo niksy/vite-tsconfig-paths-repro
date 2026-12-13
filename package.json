@@ -1,0 +1,12 @@
+{
+  "name": "repro",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#x/*": "./shared/*"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2"
+  }
+}
